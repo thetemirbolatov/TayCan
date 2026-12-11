@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="logo.png">Логотип</img>
+  <img src="logo.png" alt="TayCan" width="100" height="100" align="absmiddle" />
 
-# TayCan
+<h1>
+  TayCan
+</h1>
 
 **Автономная студия интеллектуального дизайна и генерации презентаций для macOS**
 
